@@ -2,10 +2,11 @@
 
 Create a mapped drive to multiple Prusa printers USB storage
 
-This is an entirely LAN solution, it works offline as in no cloud or Internet dependancy
+This is an entirely LAN solution, it works offline as in no cloud or Internet dependency
 
- - Modify either of the printers.example-*.json with the details of your printer(s), save this as printers.json
- - Place <b>printers.json</b> and <b>PrusaDrive.exe</b> in the same folder and run it, the drive letter is created automatically, the sub-folder(s) are the name of your printer(s) from the .json file
+ - Modify either of the printers.example-*.json with the details of your printer(s), save this file as printers.json
+ - Place <b>printers.json</b> and <b>PrusaDrive.exe</b> in the same folder and run it, the drive letter is then created automatically,
+   after opening the drive letter sub-folder(s) are the name of your printer(s) from the .json file
  - Enjoy coping files to/from the USB stick without wearing out the USB port anymore!
  - Click on the system tray icon to open the drive letter
  - Right-click on the system tray icon and pick Exit (Unmount Drive) to close
